@@ -1,24 +1,94 @@
 @media screen and (min-width: 810px) {
   body {
     margin: 0;
-    padding: 1rem;
-  }
-
-  .mobile_navbar {
-    display: block;
-  }
-
-  .desktop-nav {
-    display: none;
-  }
-
-  @media screen and (min-width: 810px) {
-  body {
     padding: 2rem 7%;
   }
 
-  .works .projects {
-    grid-template-columns: repeat(3, 1fr);
+  .mobile_navbar {
+    display: none;
+  }
+
+  .desktop-nav {
+    display: block;
+    position: fixed;
+    top: 16px;
+    left: 7%;
+    width: 86%;
+    padding: 12px 24px;
+    background-color: rgba(15, 15, 27, 0.78);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(148, 148, 228, 0.18);
+    border-radius: 12px;
+    z-index: 1000;
+  }
+
+  .desktop-nav ul {
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+    list-style: none;
+    align-items: center;
+  }
+
+  .desktop-nav a {
+    color: #e2e8f0;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 500;
+    font-size: 0.98rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    position: relative;
+    transition: color 0.25s ease;
+  }
+
+  .nav-center-links a::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: #9494e4;
+    transition: width 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .nav-center-links a:hover {
+    color: #fff;
+  }
+
+  .nav-center-links a:hover::after {
+    width: 100%;
+  }
+
+  .desktop-nav-btn {
+    border: 1px solid rgba(148, 148, 228, 0.6);
+    border-radius: 8px;
+    padding: 9px 26px;
+    transition: background-color 0.25s ease,
+                border-color 0.25s ease,
+                transform 0.25s ease;
+  }
+
+  .desktop-nav-btn:hover {
+    background-color: #5454d4;
+    border-color: #5454d4;
+    transform: translateY(-1px);
+  }
+
+  .desktop-nav-btn a {
+    color: #fff;
+    font-weight: 600;
+  }
+
+  .logo h1 {
+    font-size: 1.75rem;
+  }
+
+  .logo img {
+    width: 34px;
+    height: 34px;
   }
 
   .headline {
@@ -29,119 +99,77 @@
       56% 15%,
       100% 13%;
     background-size: 25rem, 3.5rem, 6.5rem, 6.5rem, 3.5rem;
-    padding: 5rem 0;
+    padding: 7rem 0 5rem 0;
   }
 
   .headline-text {
     display: flex;
     flex-direction: column;
-    max-width: 600px;
+    max-width: 640px;
     text-align: left;
-    font-size: 1.5rem;
-    gap: 20px;
+    gap: 24px;
   }
 
-  .about-content p {
-    font-size: 1.8rem;
+  .headline-text h1 {
+    font-size: 4.5rem;
+    line-height: 1.08;
+  }
+
+  .headline-text h2 {
+    font-size: 2.2rem;
+    margin-top: -8px;
   }
 
   .headline-text p {
     text-align: left;
-    font-size: 20px;
-    line-height: 170%;
+    font-size: 1.125rem;
+    line-height: 1.75;
   }
 
-  .headline-text h1 {
-    font-size: 5rem;
+  .works .projects {
+    grid-template-columns: repeat(3, 1fr);
   }
 
-  .headline-text h2 {
-    font-size: 3rem;
+  .about-content p {
+    font-size: 1.25rem;
   }
 
   .about-list {
     display: flex;
     flex-direction: row;
+    justify-content: space-between;
   }
 
   .about-card {
-    width: 40%;
+    width: 32%;
   }
 
   .contact-container {
     display: flex;
-    gap: 10px;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 48px;
+    padding: 60px 0;
   }
 
   .contact-container h3 {
-    font-size: 2.5rem;
-    margin-top: 5rem;
+    font-size: 2.25rem;
+    text-align: left;
+    margin-top: 1rem;
+    max-width: 480px;
   }
 
-  .contact-container .btn {
-    align-self: self-start;
+  .form-action {
+    align-items: flex-start;
   }
 
   .contact-form {
     width: 100%;
-    max-width: 600px;
+    max-width: 580px;
   }
 
   .social-line {
     width: 15%;
   }
-
-  .desktop-nav {
-    display: block;
-    position: fixed;
-    top: 10px;
-    width: 86%;
-  }
-
-  .desktop-nav ul {
-    display: flex;
-    justify-content: space-between;
-    gap: 30px;
-    list-style: none;
-    align-items: center;
-  }
-
-  .mobile_navbar {
-    display: none;
-  }
-
-  .desktop-nav-btn {
-    border: 1px solid white;
-    border-radius: 5px;
-    padding: 10px 40px;
-    animation: pulseEffect 1.5s ease-in-out 7 forwards;
-  }
-
-  @keyframes pulseEffect {
-    0% {
-      transform: scale(1);
-    }
-    50% {
-      transform: scale(1.5);
-    }
-    100% {
-      transform: scale(1);
-    }
-  }
-
-  .desktop-nav a {
-    color: white;
-    text-decoration: none;
-    display: flex;
-    align-items: center;
-  }
-
-  .logo h1 {
-    font-size: 2.2rem;
-  }
-
-  .logo img {
-    width: 35px;
-    height: 35px;
-  }
 }
+
