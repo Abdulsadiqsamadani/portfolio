@@ -3,53 +3,58 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1.0" />
-
     <link rel="stylesheet" type="text/css" href="./style.css" />
-    <link rel="stylesheet" type="text/css" href="./desktop_style.css" media="screen and (min-width: 810px)" />
-    <title>Abdulbasid's Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap&family=Luckiest+Guy&display=swap&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+      type="text/css"
+      href="./desktop_style.css"
+      media="screen and (min-width: 810px)"
+    />
+    <title>Abdulbasid's Portfolio</title>
+       <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link
+      href="https://googleapis.com"
       rel="stylesheet"
     />
   </head>
   <body>
     <header class="toolbar">
       <div class="mobile_navbar_li">
-  <button type="button" class="close-btn">&times;</button>
+        <button type="button" class="close-btn">&times;</button>
+        <ul>
+          <li><a href="#headline">Portfolio</a></li>
+          <li><a href="#works">Projects</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
 
-  <ul>
-    <li><a href="#headline">Portfolio</a></li>
-    <li><a href="#works">Projects</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#contact">Contact</a></li>
-  </ul>
-</div>
       <nav class="mobile_navbar">
         <ul>
           <li class="logo">
             <a href="#headline">
-              <img src="assets/my-logo.png"  alt="logo" />
+              <img src="assets/my-logo.png" alt="logo" />
               <h1>amadani</h1>
             </a>
           </li>
           <li>
-            <button class="hamburger">
+            <button class="hamburger" aria-label="Open menu">
               <img src="assets/hambuger.svg" alt="Menu" />
             </button>
           </li>
         </ul>
       </nav>
+
       <nav class="desktop-nav">
         <ul>
           <li class="logo">
             <a href="#headline">
-              <img src="assets/my-logo.png  " alt="logo" />
-                <h1>amadani</h1>
+              <img src="assets/my-logo.png" alt="logo" />
+              <h1>amadani</h1>
             </a>
           </li>
-          <ul>
+          <ul class="nav-center-links">
             <li><a href="#headline">Portfolio</a></li>
             <li><a href="#works">Projects</a></li>
             <li><a href="#about">About</a></li>
@@ -60,91 +65,89 @@
         </ul>
       </nav>
     </header>
-    <section class="headline" id="headline">
-      <div class="headline-text">
-        <h1>Abdulbasid<br />Sadiq<br />Abdussamad</h1>
-        <h2>Software Developer</h2>
-        <p>
-          Showcasing my work and skills in web development,with a focus on
-          crafting clean,responsive design using HTML and CSS.Explore my project
-          and in touch to colaborate
+
+           <section class="headline" id="headline">
+      <div class="headline-text hero-stagger">
+        <span class="greeting-eyebrow">Hello, I'm</span>
+        <h1 class="brand-name">Abdulsadiqsamadaneey</h1>
+        <h2 class="role-rotator">
+          I'm a <span id="dynamic-role" class="role-word">Full-Stack Software Engineer</span>
+        </h2>
+        <p class="ai-stream-text">
+          I build fast, reliable, and accessible web applications engineered
+          with clean, modular code. By combining modern interface architecture
+          with intuitive design, I turn complex ideas into smooth, dependable
+          digital products that work seamlessly on any device.
         </p>
-          <button class="btn" type="button">
+
+        <a href="#about" class="btn">
           Checkout My CV
           <img src="assets/Icon.svg" alt="Arrow" class="arrow-icon" />
-        </button>
-      </a>
+        </a>
       </div>
     </section>
-  <section class="works" id="works">
-  <h2>My Recent Works</h2>
-  <hr class="main-line" />
-
-  <div id="projects-grid" class="projects"></div>
-
-  <div id="project-modal" class="modal hidden">
-    <div class="modal-content">
-      <button id="modal-close" class="modal-x-btn">&times;</button>
-
-      <h2 id="modal-title"></h2>
 
 
-      <img id="modal-image" src="" alt="Project Image">
-      
-     
-      <p id="modal-description"></p>
 
-       <ul id="modal-tags" class="tags"></ul>
+    <section class="works reveal" id="works">
+      <h2>My Recent Works</h2>
+      <hr class="main-line" />
+      <div id="projects-grid" class="projects"></div>
 
-
-      <div class="modal-actions">
-        <a id="modal-live" href="#" target="_blank" class="btn">See Live</a>
-        <a id="modal-source" href="#" target="_blank" class="btn">See Source</a>
+      <div id="project-modal" class="modal hidden">
+        <div class="modal-content">
+          <button id="modal-close" class="modal-x-btn">&times;</button>
+          <h2 id="modal-title"></h2>
+          <img id="modal-image" src="" alt="Project Image" />
+          <p id="modal-description"></p>
+          <ul id="modal-tags" class="tags"></ul>
+          <div class="modal-actions">
+            <a id="modal-live" href="#" target="_blank" class="btn">See Live</a>
+            <a id="modal-source" href="#" target="_blank" class="btn">See Source</a>
+          </div>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
-    <section class="about" id="about">
-      <div class="about-content">
+    </section>
+
+    <section class="about reveal" id="about">
+            <div class="about-content">
         <h2>About me</h2>
-        <p>
-          I can help you build a product, feature or website. look through some
-          of my work and experience! If you like what you see and see a project
-          you need coded,don't hesitate to contact me.
+        <p class="ai-stream-text">
+          I help startups, teams, and businesses turn concepts into polished,
+          high-performing websites and web applications. Focused on speed,
+          scalability, and effortless user experience, I write maintainable
+          software built to grow with your goals.
         </p>
-        <a href="" class="btn">Get my resume</a>
+        <a href="#contact" class="btn">Get my resume</a>
       </div>
       <ul class="about-list">
-        <li class="about-card">
+        <li class="about-card reveal">
           <img src="assets/languages.svg" alt="lang icon" />
           <h3>Languages</h3>
           <ul class="tags">
-            <li>Javascript</li>
+            <li>JavaScript</li>
             <li>Ruby</li>
             <li>HTML</li>
             <li>CSS</li>
           </ul>
         </li>
-        <li class="about-card">
+        <li class="about-card reveal">
           <img src="assets/frameworks.svg" alt="framework icon" />
           <h3>Frameworks</h3>
           <ul class="tags">
             <li>React.js</li>
             <li>Ruby</li>
             <li>RSpec</li>
-            <li>Capybaara</li>
+            <li>Capybara</li>
             <li>Selenium</li>
           </ul>
         </li>
-        <li class="about-card">
-          <img
-            src="assets/skills.svg"
-            alt="this icoon too is missing but soon"
-          />
+        <li class="about-card reveal">
+          <img src="assets/skills.svg" alt="skills icon" />
           <h3>Skills</h3>
           <ul class="tags">
-            <li>Database management</li>
-            <li>Version control</li>
+            <li>Database Management</li>
+            <li>Version Control</li>
             <li>CLI</li>
             <li>Web Development</li>
             <li>API Design</li>
@@ -152,36 +155,119 @@
         </li>
       </ul>
     </section>
-    <section class="contact-container" id="contact">
-      <h3>I'm always intersted in hearing about new projects, so if you'd like to
-        chat please get in touch
-      </h3>
+
+        <section class="contact-container reveal" id="contact">
+            <div class="contact-intro">
+        <div class="ai-status-pill">
+          <span class="pulse-dot"></span>
+          <span>Available for Full-Time Roles &amp; Technical Consulting</span>
+        </div>
+        <h3 id="contact-heading" class="ai-stream-text">
+          Ready to ship your next product or scale your engineering team?
+          Initiate a conversation below.
+        </h3>
+        <p class="contact-subtext">
+          Select an inquiry template to auto-generate a message, or write your
+          project brief directly.
+        </p>
+        <div class="quick-prompts">
+          <button
+            type="button"
+            class="prompt-chip"
+            data-prompt="Hello Abdulsadiq, we reviewed your engineering portfolio and would like to schedule a conversation regarding a Software Engineering role on our team."
+          >
+            Engineering Role
+          </button>
+          <button
+            type="button"
+            class="prompt-chip"
+            data-prompt="Hello Abdulsadiq, we are looking for an engineer to architect and deliver a full-stack web application. Are you available to discuss scope and timelines?"
+          >
+            Product Build
+          </button>
+          <button
+            type="button"
+            class="prompt-chip"
+            data-prompt="Hello Abdulsadiq, I'd like to connect regarding a technical collaboration or system architecture consultation."
+          >
+            Technical Consultation
+          </button>
+        </div>
+      </div>
+      
       <form
         class="contact-form"
-        action="https://formspree.io/f/xwpqedvo"
+        action="https://formspree.io"
         method="post"
       >
-        <input type="text" id="name" name="user-name" placeholder="Full Name" maxlength="30" required>
-        <input type="email" id="contact-email" name="email" placeholder="your@gmail.com" required>
-        <textarea id="msg" placeholder="Hey i'd like to connect to..." maxlength="500"required></textarea
-        >
+        <input
+          type="text"
+          id="name"
+          name="user-name"
+          placeholder="Full Name"
+          maxlength="30"
+          required
+        />
+        <input
+          type="email"
+          id="contact-email"
+          name="email"
+          placeholder="your@email.com"
+          required
+        />
+        <textarea
+          id="msg"
+          name="message"
+          placeholder="Select a prompt on the left or describe your project..."
+          maxlength="500"
+          required
+        ></textarea>
         <div class="form-action">
-         <small id="email-error"></small>
-        <button class="btn" type="submit">Get in touch</button>
+          <small id="email-error"></small>
+          <button class="btn" type="submit">
+            Send Message
+            <img src="assets/Icon.svg" alt="Send" class="arrow-icon" />
+          </button>
+        </div>
       </form>
     </section>
-    <section>
-      <footer>
+
+    <footer>
       <div class="social-icon">
-        <img src="assets/twitter.svg">
-        <img src="assets/Linkedin icon.svg">
-        <img src="assets/medium.svg">
-        <img src="assets/github.svg">
-        <img src="assets/angellist.svg">
+        <a
+          href="https://x.com/sadiqsamadani"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="X"
+        >
+          <img src="assets/New twitter logo x 2023 twitter x logo vector download _ Premium Vector.jpg" alt="Twitter" />
+        </a>
+        <a
+          href="https://linkedin.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="LinkedIn"
+        >
+          <img src="assets/Linkedin icon.svg" alt="LinkedIn" />
+        </a>
+        <a
+          href="https://www.instagram.com/abdulsadiqsamadani?hvrq=MWljNGhydnNodGdmbw%3D%3D&utm_source=qr"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Medium"
+        >
+          <img src="assets/Instagram Logo PNG Transparent & SVG Vector - Freebie Supply.jpg" alt="Instagram" />
+        </a>
+        <a
+          href="https://github.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+        >
+          <img src="assets/Github Logo PNG Vector (SVG) Free Download.jpg" alt="GitHub" />
+        </a>
       </div>
-      <div class="social-line"></div>
-      </footer>
-    </section>
+    </footer>
 
     <script src="./main.js"></script>
   </body>
